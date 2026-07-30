@@ -6,6 +6,11 @@
 
 A simple Qt-based file browser built with PySide6. This app helps you navigate directories, display files and folders, and remember the currently selected directory.
 
+</br>
+<div align="center">    
+<img src="Screenshot 2026-07-30 114853.png"  />
+</div>
+
 ## Features
 
 - Browse directories using a file selector
