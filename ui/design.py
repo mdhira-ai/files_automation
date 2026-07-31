@@ -114,6 +114,72 @@ class Ui_MainWindow(object):
 
         self.horizontalLayout.addLayout(self.verticalLayout_2)
 
+        self.horizontalLayoutWidget_2 = QWidget(self.centralwidget)
+        self.horizontalLayoutWidget_2.setObjectName(u"horizontalLayoutWidget_2")
+        self.horizontalLayoutWidget_2.setGeometry(QRect(290, 180, 191, 111))
+        self.horizontalLayout_3 = QHBoxLayout(self.horizontalLayoutWidget_2)
+        self.horizontalLayout_3.setObjectName(u"horizontalLayout_3")
+        self.horizontalLayout_3.setContentsMargins(0, 0, 0, 0)
+        self.verticalLayout_5 = QVBoxLayout()
+        self.verticalLayout_5.setObjectName(u"verticalLayout_5")
+        self.label_filesize_5 = QLabel(self.horizontalLayoutWidget_2)
+        self.label_filesize_5.setObjectName(u"label_filesize_5")
+
+        self.verticalLayout_5.addWidget(self.label_filesize_5)
+
+        self.label_type_5 = QLabel(self.horizontalLayoutWidget_2)
+        self.label_type_5.setObjectName(u"label_type_5")
+
+        self.verticalLayout_5.addWidget(self.label_type_5)
+
+        self.label_location_5 = QLabel(self.horizontalLayoutWidget_2)
+        self.label_location_5.setObjectName(u"label_location_5")
+
+        self.verticalLayout_5.addWidget(self.label_location_5)
+
+        self.label_date_created_5 = QLabel(self.horizontalLayoutWidget_2)
+        self.label_date_created_5.setObjectName(u"label_date_created_5")
+
+        self.verticalLayout_5.addWidget(self.label_date_created_5)
+
+        self.label_date_modified_5 = QLabel(self.horizontalLayoutWidget_2)
+        self.label_date_modified_5.setObjectName(u"label_date_modified_5")
+
+        self.verticalLayout_5.addWidget(self.label_date_modified_5)
+
+
+        self.horizontalLayout_3.addLayout(self.verticalLayout_5)
+
+        self.verticalLayout_6 = QVBoxLayout()
+        self.verticalLayout_6.setObjectName(u"verticalLayout_6")
+        self.label_filesize_6 = QLabel(self.horizontalLayoutWidget_2)
+        self.label_filesize_6.setObjectName(u"label_filesize_6")
+
+        self.verticalLayout_6.addWidget(self.label_filesize_6)
+
+        self.label_type_6 = QLabel(self.horizontalLayoutWidget_2)
+        self.label_type_6.setObjectName(u"label_type_6")
+
+        self.verticalLayout_6.addWidget(self.label_type_6)
+
+        self.label_location_6 = QLabel(self.horizontalLayoutWidget_2)
+        self.label_location_6.setObjectName(u"label_location_6")
+
+        self.verticalLayout_6.addWidget(self.label_location_6)
+
+        self.label_date_created_6 = QLabel(self.horizontalLayoutWidget_2)
+        self.label_date_created_6.setObjectName(u"label_date_created_6")
+
+        self.verticalLayout_6.addWidget(self.label_date_created_6)
+
+        self.label_date_modified_6 = QLabel(self.horizontalLayoutWidget_2)
+        self.label_date_modified_6.setObjectName(u"label_date_modified_6")
+
+        self.verticalLayout_6.addWidget(self.label_date_modified_6)
+
+
+        self.horizontalLayout_3.addLayout(self.verticalLayout_6)
+
         self.splitter = QSplitter(self.centralwidget)
         self.splitter.setObjectName(u"splitter")
         self.splitter.setGeometry(QRect(10, 540, 471, 23))
@@ -158,6 +224,16 @@ class Ui_MainWindow(object):
         self.label_location_2.setText("")
         self.label_date_created_2.setText("")
         self.label_date_modified_2.setText("")
+        self.label_filesize_5.setText(QCoreApplication.translate("MainWindow", u"folder size:", None))
+        self.label_type_5.setText(QCoreApplication.translate("MainWindow", u"type:", None))
+        self.label_location_5.setText(QCoreApplication.translate("MainWindow", u"location:", None))
+        self.label_date_created_5.setText(QCoreApplication.translate("MainWindow", u"Date Created:", None))
+        self.label_date_modified_5.setText(QCoreApplication.translate("MainWindow", u"Date Modified:", None))
+        self.label_filesize_6.setText("")
+        self.label_type_6.setText("")
+        self.label_location_6.setText("")
+        self.label_date_created_6.setText("")
+        self.label_date_modified_6.setText("")
         self.pushButton_5.setText(QCoreApplication.translate("MainWindow", u"Rename", None))
         self.pushButton_4_delete.setText(QCoreApplication.translate("MainWindow", u"Delete", None))
         self.pushButton_3_createfile.setText(QCoreApplication.translate("MainWindow", u"Create file", None))
