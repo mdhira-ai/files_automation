@@ -8,7 +8,8 @@ A simple Qt-based file browser built with PySide6. This app helps you navigate d
 
 </br>
 <div align="center">    
-<img src="Screenshot 2026-07-30 114853.png"  />
+<img src="Screenshot 2026-07-31 004753.png"  />
+
 </div>
 
 ## Features
